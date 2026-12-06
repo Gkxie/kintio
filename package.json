@@ -47,9 +47,9 @@
   "dependencies": {
     "@hono/node-server": "^2.0.12",
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "cross-spawn": "7.0.6",
+    "cross-spawn": "8.0.0",
     "hono": "^4.13.5",
-    "pngjs": "5.0.0",
+    "pngjs": "7.0.0",
     "qrcode": "1.5.4",
     "zod": "^4.4.3"
   },
